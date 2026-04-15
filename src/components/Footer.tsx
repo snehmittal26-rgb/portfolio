@@ -26,7 +26,7 @@ const Footer = () => {
           ))}
         </div>
         <p className="text-xs text-muted-foreground">
-          Built with ❤️ using React & Tailwind CSS
+          Built By ❤️ Sneha Mittal
         </p>
       </div>
     </footer>
